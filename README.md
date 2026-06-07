@@ -29,3 +29,43 @@ Clona este repositorio y navega a la carpeta del proyecto:
 ```bash
 git clone [https://github.com/TuUsuario/Monumenta-AI-Turismo.git](https://github.com/TuUsuario/Monumenta-AI-Turismo.git)
 cd Monumenta-AI-Turismo
+
+```
+
+## 🚀 Ejecución Local
+
+Para levantar el sistema de manera local, es necesario ejecutar los servicios en **tres terminales distintas**, respetando el siguiente orden:
+
+### 1️⃣ Servidor LLM (Ollama)
+
+```bash
+ollama serve
+```
+
+### 2️⃣ Backend API (FastAPI)
+
+```bash
+uvicorn backend_api:app --reload
+```
+
+### 3️⃣ Frontend (Streamlit)
+
+```bash
+streamlit run app.py
+```
+
+---
+
+## 🤝 Contribuciones y Expansión del Dataset
+
+Este proyecto es de **código abierto** y ha sido desarrollado **sin fines de lucro** para promover el conocimiento libre y la preservación digital del patrimonio. Las contribuciones mediante **Pull Requests** son completamente bienvenidas.
+
+Si deseas colaborar ampliando el conjunto de datos de entrenamiento para **YOLOv8** mediante la incorporación de nuevas clases de monumentos, se recomienda realizar la anotación manual de las imágenes (trazado de *bounding boxes*) utilizando la herramienta **LabelImg**.
+
+> **Nota para usuarios de Linux:** presta especial atención a la sensibilidad entre mayúsculas y minúsculas al ejecutar el comando en la terminal. Debes escribir `labelImg` y no `labelimg`, ya que esto puede provocar errores al iniciar correctamente el entorno virtual.
+
+---
+
+## 📄 Licencia
+
+Este proyecto se distribuye bajo la licencia **GNU General Public License v3.0**. Ver el archivo [LICENSE](LICENSE) para más detalles.
